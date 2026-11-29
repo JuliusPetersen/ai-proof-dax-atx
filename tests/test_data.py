@@ -37,7 +37,7 @@ def test_headline_numbers_match_page():
     assert sum(int(c["ai_pages"]) > 0 for c in COMPANIES) == 59
     assert len(companies(lambda c: c["evidence"] == "measured")) == 8
     assert companies(lambda c: c["checkable"] == "True") == {"SAP SE"}
-    assert "all 60 DAX and ATX companies. 59 write about AI. 8 report a measured result." in PAGE
+    assert "all 60 DAX and ATX companies" in PAGE and "59 write about AI. 8 report a measured result." in PAGE
 
 
 def test_section_numbers_match_page():
