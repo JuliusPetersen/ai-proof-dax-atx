@@ -1,6 +1,6 @@
 # Brief for coding agents
 
-You code AI value claims in annual reports. Work only with files in /Users/juliuspetersen/Claude/ai-value-ledger.
+You code AI value claims in annual reports. Work only with files in the project folder.
 
 1. Read `analysis/CODEBOOK.md` fully. Follow it strictly.
 2. For each company slug you are given:

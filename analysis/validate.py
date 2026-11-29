@@ -4,7 +4,7 @@ Checks per claim: allowed values, page is an AI page of that report, and every n
 appears on the cited page (digits compared after removing separators, so "1.2 million" matches "1,2 Mio.").
 Claims that fail are listed and left out of the dataset until fixed.
 
-Output: data/claims.csv, data/companies.csv, public/data.json
+Output: data/claims.csv, data/companies.csv, public/data.json, public/data.js, public/*.csv
 Usage: .venv/bin/python analysis/validate.py
 """
 import csv, json, pathlib, re, sys
@@ -90,8 +90,11 @@ def main() -> None:
         w.writeheader()
         w.writerows(companies)
     (ROOT / "public").mkdir(exist_ok=True)
-    (ROOT / "public" / "data.json").write_text(json.dumps({"claims": claims, "companies": companies},
-                                                          ensure_ascii=False, indent=0))
+    payload = json.dumps({"claims": claims, "companies": companies}, ensure_ascii=False, indent=0)
+    (ROOT / "public" / "data.json").write_text(payload)
+    (ROOT / "public" / "data.js").write_text("window.DATA = " + payload + ";\n")  # works from file:// too
+    for name in ("claims.csv", "companies.csv"):
+        (ROOT / "public" / name).write_text((ROOT / "data" / name).read_text())
     print(f"{len(companies)} reports, {len(claims)} claims ok, {len(problems)} problems")
     for p in problems:
         print("PROBLEM", *p, sep="\t")

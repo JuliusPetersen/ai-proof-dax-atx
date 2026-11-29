@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI proof in DAX and ATX reports</title>
+<meta name="description" content="Every AI value claim in the 2025 annual reports of the 60 DAX and ATX companies, with page numbers, sorted into measured results, targets and statements without a number.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #fbfbf9; --ink: #1d2124; --muted: #5a6268; --rule: #d9dcd8; --soft: #f0f2ee;
+  --measured: #1b5e4e; --target: #4e9a85; --qual: #b9d8cd; --link: #17594a; --focus: #b45309;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141716; --ink: #e8ebe8; --muted: #a3aba6; --rule: #343a37; --soft: #1d2120;
+    --measured: #9fe0cb; --target: #4fa58d; --qual: #2f5a50; --link: #8fd6be; --focus: #f59e0b;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #141716; --ink: #e8ebe8; --muted: #a3aba6; --rule: #343a37; --soft: #1d2120;
+  --measured: #9fe0cb; --target: #4fa58d; --qual: #2f5a50; --link: #8fd6be; --focus: #f59e0b;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.55 "Schibsted Grotesk", system-ui, sans-serif; }
+.rung .n, .split b, td.pg { font-variant-numeric: tabular-nums; }
+main { max-width: 1040px; margin: 0 auto; padding: 40px 16px 64px; }
+.prose { max-width: 680px; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.08; font-weight: 700; letter-spacing: -0.015em; margin: 0 0 20px; max-width: 18ch; }
+h2 { font-size: 24px; line-height: 1.2; font-weight: 700; margin: 56px 0 12px; }
+h3 { font-size: 18px; margin: 28px 0 6px; }
+p { margin: 0 0 14px; }
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.lede { font-size: 20px; line-height: 1.5; }
+.byline { color: var(--muted); font-size: 15px; margin-top: 18px; }
+.small { font-size: 15px; color: var(--muted); }
+
+/* Ladder: the one memorable element */
+.ladder { margin: 36px 0 8px; display: grid; gap: 6px; }
+.rung { display: grid; grid-template-columns: minmax(150px, 290px) 1fr; gap: 14px; align-items: center; }
+.rung .label { font-size: 16px; text-align: right; }
+.rung .track { position: relative; height: 34px; margin-right: 44px; }
+.rung .bar { height: 100%; background: var(--measured); border-radius: 0 4px 4px 0; min-width: 3px; }
+.rung .n { position: absolute; top: 50%; transform: translateY(-50%); font-weight: 700; font-size: 18px; padding-left: 8px; white-space: nowrap; }
+.rung .who { display: block; font-size: 13px; color: var(--muted); margin-top: -2px; }
+.rung:last-child .bar { background: var(--focus); }
+.note-under { font-size: 14px; color: var(--muted); margin-left: calc(min(290px, 40%) + 14px); }
+
+/* Claims */
+.claim { border-top: 1px solid var(--rule); padding: 14px 0; display: grid; grid-template-columns: 190px 1fr; gap: 6px 18px; }
+.claim .co { font-weight: 700; }
+.claim .co .pg { display: block; font-weight: 400; font-size: 14px; }
+.claim .fig { font-weight: 700; }
+.misses { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.miss { font-size: 13px; border: 1px solid var(--rule); border-radius: 3px; padding: 1px 7px; color: var(--muted); }
+.miss.ok { border-color: var(--measured); color: var(--ink); }
+
+.level { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; white-space: nowrap; }
+.level i { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }
+.level.measured i { background: var(--measured); }
+.level.target i { background: var(--target); }
+.level.qualitative i { background: var(--qual); border: 1px solid var(--target); }
+
+.twocol { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.split { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0; }
+.split div { background: var(--soft); padding: 14px; border-radius: 4px; }
+.split b { display: block; font-size: 28px; line-height: 1.1; }
+
+/* Explorer */
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 16px 0 8px; padding: 14px; background: var(--soft); border-radius: 4px; }
+.filters label { display: grid; gap: 3px; font-size: 14px; color: var(--muted); }
+select { max-width: 100%; }
+select, button { font: inherit; font-size: 15px; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; padding: 6px 8px; min-height: 38px; }
+button { cursor: pointer; }
+.count { font-size: 15px; color: var(--muted); margin: 6px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th { text-align: left; font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--ink); padding: 6px 8px 6px 0; }
+td { border-bottom: 1px solid var(--rule); padding: 9px 8px 9px 0; vertical-align: top; }
+td.pg { white-space: nowrap; }
+.empty { padding: 18px 0; color: var(--muted); }
+
+.checklist { counter-reset: c; list-style: none; padding: 0; margin: 12px 0; }
+.checklist li { counter-increment: c; padding: 10px 0 10px 40px; position: relative; border-top: 1px solid var(--rule); }
+.checklist li::before { content: counter(c); position: absolute; left: 0; top: 9px; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--measured); text-align: center; font-size: 14px; line-height: 23px; font-weight: 700; }
+
+details { border-top: 1px solid var(--rule); padding: 10px 0; }
+summary { cursor: pointer; font-weight: 500; }
+footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .rung { grid-template-columns: 1fr; gap: 2px; }
+  .rung .label { text-align: left; font-size: 15px; }
+  .rung .track { height: 26px; }
+  .note-under { margin-left: 0; }
+  .claim { grid-template-columns: 1fr; }
+  .twocol, .split { grid-template-columns: 1fr; }
+  .filters label, .filters select, .filters button { width: 100%; }
+  thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  td { border: 0; padding: 2px 0; }
+  td.co { font-weight: 700; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rung .bar { transform-origin: left center; transition: transform 700ms cubic-bezier(.2,.7,.2,1); }
+  .rung .bar.pre { transform: scaleX(0); }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="prose">
+  <h1>What Germany's and Austria's largest companies can prove about AI</h1>
+  <p class="lede">I read the AI passages in the 2025 annual reports of all 60 DAX and ATX companies.
+  59 write about AI. 8 report a measured result. <strong>One</strong> reports a company-level result with a
+  baseline that is not mixed up with other drivers.</p>
+  <p>Each claim below links to the report page it comes from. The register is meant for anyone preparing
+  an AI business case for a German or Austrian board: it shows what peers have actually put on the
+  record, and the bar a claim has to clear before a CFO should believe it.</p>
+  <p class="byline">By Julius Petersen, MSc student at Nova SBE in Lisbon. Independent analysis, not affiliated with or endorsed by any company named here. Data as of 29 November 2026.</p>
+</header>
+
+<section aria-labelledby="ladder-h">
+  <h2 id="ladder-h" class="prose">From talk to proof, step by step</h2>
+  <div class="ladder" id="ladder" role="list"></div>
+  <p class="note-under">Company names appear once ten or fewer remain. A checkable claim is measured, has a figure, a period,
+  a baseline, covers the group or a business unit, and is not bundled with other drivers.</p>
+</section>
+
+<section class="prose" aria-labelledby="closest-h">
+  <h2 id="closest-h">The measured results, and what each one lacks</h2>
+  <p>Sixteen claims from eight companies carry a number for something that already happened. Most are one
+  use case, have no period, or credit AI together with automation or a product mix. That does not make
+  them wrong. It makes them hard to use as a peer benchmark.</p>
+</section>
+<div id="measured"></div>
+
+<section aria-labelledby="pattern-h">
+  <h2 id="pattern-h" class="prose">Almost every claim is about saving effort</h2>
+  <div class="prose">
+  <p id="path-text"></p>
+  <div class="split" id="split"></div>
+  <p>BCG Henderson Institute's July 2026 study of 600+ US companies found the opposite among its AI leaders:
+  59% use AI mainly to scale, 21% to innovate, and only 10% mainly to save. The two studies measure different
+  things (my mapping of report text to their three paths is my own reading), so this is a contrast, not a test.
+  Still, if growth is where AI value comes from, it is almost absent from what these 60 companies report.</p>
+  </div>
+</section>
+
+<section class="prose" aria-labelledby="demand-h">
+  <h2 id="demand-h">Where the hard numbers are: AI as a market</h2>
+  <p>The precise AI figures in these reports describe demand from AI, not the use of it. Infineon's revenue from
+  power supplies for AI servers rose from about EUR 250 million to over EUR 700 million in fiscal 2025 (p. 50).
+  AT&amp;S, HOCHTIEF and RWE credit orders or deals to AI data centres. These are left out of the claims, because
+  they say nothing about what AI does inside the company.</p>
+  <p>Numbers on internal use do exist, just not in the audited report. Deutsche Telekom's annual report has
+  62 pages that mention AI and no figure for its own AI effects; it says the RAN Guardian agent cuts network
+  troubleshooting time (p. 48). At its AI Investor Day on 5 October 2026 the same agent came with a number:
+  response time to network strain down from several hours to about one minute. Telekom also expects AI and
+  automation to cut indirect costs by about EUR 2.5 billion by 2030 compared with 2023. The FY2026 reports,
+  due in spring 2027, will show whether such figures move into the audited record.</p>
+</section>
+
+<section aria-labelledby="explore-h">
+  <h2 id="explore-h" class="prose">All 67 claims</h2>
+  <p class="prose">Filter by index, sector or evidence. Pick a company to see its own claims next to those of its sector peers.
+  The page link opens the report at that page in most browsers.</p>
+  <div class="filters" role="group" aria-label="Filters">
+    <label>Index <select id="f-index"><option value="">DAX and ATX</option><option>DAX</option><option>ATX</option></select></label>
+    <label>Sector <select id="f-sector"><option value="">All sectors</option></select></label>
+    <label>Evidence <select id="f-evidence"><option value="">All levels</option><option value="measured">Measured</option><option value="target">Target</option><option value="qualitative">No number</option></select></label>
+    <label>Peer view for <select id="f-company"><option value="">No company</option></select></label>
+    <button type="button" id="dl">Download shown rows as CSV</button>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <table>
+    <thead><tr><th scope="col">Company</th><th scope="col">Page</th><th scope="col">Claim (my words)</th><th scope="col">Figure</th><th scope="col">Evidence</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="small">Companies with no claim at all: <span id="none"></span>.</p>
+</section>
+
+<section class="prose" aria-labelledby="bar-h">
+  <h2 id="bar-h">The bar for a board-ready AI claim</h2>
+  <p>The five tests used here work as a checklist for any AI business case, a vendor's promise or a draft of
+  next year's annual report. A claim that passes all five can be compared with a peer's.</p>
+  <ol class="checklist">
+    <li><strong>Measured, not expected.</strong> It already happened. 49 of 67 claims have no number at all, and 2 are targets.</li>
+    <li><strong>A figure.</strong> Euros, hours, a share of a process, an error rate.</li>
+    <li><strong>A period.</strong> Which year or quarter. Merck's five results on page 30 have none.</li>
+    <li><strong>A baseline.</strong> Compared with what: last year, the process before AI, a control group.</li>
+    <li><strong>Wide enough and AI alone.</strong> The group or a business unit, not one pilot, and not mixed with
+    automation or price effects. SAP's 31% operating profit growth fails here: the CEO letter credits efficiency
+    "including internal AI adoption".</li>
+  </ol>
+</section>
+
+<section class="prose" aria-labelledby="method-h">
+  <h2 id="method-h">Method and limits</h2>
+  <details open><summary>How the register was built</summary>
+    <p>Reports: the FY2025 annual report of every DAX 40 and ATX company as of November 2026 (for September or March year-ends the
+    latest full year), downloaded from investor relations pages. A script keeps the pages that mention AI (1,019 of about 22,000; SAP and Bayer block scripted downloads, so I read those two in the browser)
+    and cuts them to the passages around each mention. Coding followed a written codebook: a claim needs AI as the
+    cause, an outcome, and the company itself as the place where it happens. Claude subagents coded the passages, a second
+    script checked that every figure appears on the cited page, and I then read every measured and target claim against
+    the page and corrected eleven codings: Infineon's two AI-server revenue figures moved out, Scout24's EBITDA claim
+    marked as bundled, one scope and one figure fixed, and six forward-looking statements without a number removed.</p>
+  </details>
+  <details><summary>What this does not show</summary>
+    <p>It does not show whether companies get value from AI. It shows what they are willing to put in an audited report.
+    Capital markets days, earnings calls and press releases are not included. No second person has coded the same
+    reports, so agreement between coders is not measured. The path labels (save, scale, innovate) are my reading of
+    each claim. Nobody at a company or a consultancy has used this register yet.</p>
+  </details>
+  <details><summary>What exists already and why this is different</summary>
+    <p>Evident AI tracks disclosed AI outcomes for 50 banks worldwide; its benchmark is private. The St. Louis Fed (July 2026)
+    and Barclays (September 2026) studied US earnings calls: about 95% of AI productivity talk is about the future, and 12%
+    of companies quantify AI value. BCG Henderson Institute scored 600+ US companies from the outside on AI tech, talent and
+    deployment. FTI Consulting and Trinity College Dublin rated AI governance disclosure in the STOXX Europe 50 (2024).
+    WIK counted AI topics in DAX reports from 2022 to 2024. I found no claim-level, page-cited register of AI value claims for
+    German or Austrian companies in 16 searches across products, code, research and the companies' own channels.</p>
+  </details>
+  <details><summary>Sources</summary>
+    <ul class="small">
+      <li>Annual reports: links in the table and in <a href="companies.csv">companies.csv</a>.</li>
+      <li>BCG Henderson Institute, AI Talk Is Cheap. Value Creation Is Rare., 9 Jul 2026, <a href="https://www.bcg.com/publications/2026/how-ai-leaders-create-competitive-advantage">bcg.com</a></li>
+      <li>Deutsche Telekom, press release on its AI Investor Day, 5 Oct 2026, <a href="https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t">telekom.com</a></li>
+      <li>Evident AI, Outcomes Report, Aug 2025, <a href="https://evidentinsights.com/insights/outcomes-report/">evidentinsights.com</a></li>
+      <li>St. Louis Fed, AI and Productivity: What Firms Are Saying on Earnings Calls, 31 Jul 2026, <a href="https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls">stlouisfed.org</a></li>
+      <li>Barclays study as reported by The Wealth Advisor, 3 Sep 2026, <a href="https://www.thewealthadvisor.com/article/nearly-half-companies-talk-about-ai-only-12-will-say-what-its-worth">thewealthadvisor.com</a></li>
+      <li>FTI Consulting and Trinity College Dublin, Decoding AI Disclosure, Nov 2024, <a href="https://www.tcd.ie/media/tcd/business/research/Decoding-AI-Disclosure-Report.pdf">tcd.ie</a></li>
+      <li>WIK Diskussionsbeitrag 536, 2025, <a href="https://www.wik.org/fileadmin/user_upload/Unternehmen/Veroeffentlichungen/Diskus/2025/WIK_Diskussionsbeitrag_Nr_536.pdf">wik.org</a></li>
+    </ul>
+  </details>
+</section>
+
+<footer>
+  <p>Built by Julius Petersen with Claude Code. Data: <a href="claims.csv">claims.csv</a>, <a href="companies.csv">companies.csv</a>.
+  Code and codebook: <a href="https://github.com/JuliusPetersen/ai-proof-dax-atx">GitHub</a>.
+  <a href="https://www.linkedin.com/in/julius-petersen-is">LinkedIn</a>.</p>
+  <p>Independent work from public annual reports. Not affiliated with or endorsed by BCG or any company named here.
+  Claims are paraphrased; check the cited page before quoting.</p>
+</footer>
+</main>
+<script src="data.js"></script>
+<script>
+(() => {
+  const D = window.DATA;
+  if (!D) { document.getElementById('ladder').textContent = 'The data file did not load. Reload the page.'; return; }
+  const C = D.claims, CO = D.companies;
+  const N = CO.length;
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const short = n => n.replace(/ (AG|SE|S\.A\.|N\.V\.|KGaA|& Co\. KGaA|Aktiengesellschaft)\b.*$/, '').replace(/ & Co$/, '').replace(/ \(.*\)$/, '').replace(/ N\.V\.$/, '');
+  const truthy = v => v === true || v === 'True' || v === 'true';
+  const set = f => [...new Set(C.filter(f).map(c => c.company))];
+  const pdf = c => `${c.pdf_url}#page=${c.page}`;
+  const levelName = {measured: 'Measured', target: 'Target', qualitative: 'No number'};
+  const SECT = {automotive:'Automotive', industrials:'Industrials', chemicals_materials:'Chemicals and materials', healthcare_pharma:'Healthcare and pharma',
+    insurance:'Insurance', banks_financial_services:'Banks and financial services', tech_telecom:'Tech and telecom', consumer_retail:'Consumer and retail',
+    energy_utilities:'Energy and utilities', real_estate_construction:'Real estate and construction', transport_logistics:'Transport and logistics'};
+
+  // Ladder
+  const steps = [
+    ['Annual reports read', CO.map(c => c.company)],
+    ['Mention AI', CO.filter(c => +c.ai_pages > 0).map(c => c.company)],
+    ['Claim an AI outcome for the company', set(() => true)],
+    ['Put a number on it', set(c => c.evidence !== 'qualitative')],
+    ['Report a measured result', set(c => c.evidence === 'measured')],
+    ['Have a checkable claim', set(c => truthy(c.checkable))],
+  ];
+  const lad = document.getElementById('ladder');
+  steps.forEach(([label, cos]) => {
+    const r = document.createElement('div'); r.className = 'rung'; r.setAttribute('role', 'listitem');
+    const names = cos.length <= 10 ? cos.map(short).join(', ') : '';
+    r.innerHTML = `<div class="label">${esc(label)}${names ? `<span class="who">${esc(names)}</span>` : ''}</div>
+      <div class="track"><div class="bar pre" style="width:${cos.length / N * 100}%"></div><span class="n" style="left:calc(${cos.length / N * 100}% + 2px)">${cos.length}</span></div>`;
+    lad.appendChild(r);
+    requestAnimationFrame(() => requestAnimationFrame(() => r.querySelector('.bar').classList.remove('pre')));
+  });
+
+  // Measured claims with misses
+  const tests = c => [
+    ['figure', !!c.figure], ['period', !!c.period], ['baseline', c.baseline === 'yes'],
+    ['group or unit', c.scope === 'group' || c.scope === 'unit'], ['AI alone', !truthy(c.ai_bundled)]];
+  const scopeName = {group: 'whole group', unit: 'business unit', use_case: 'one use case', pilot: 'pilot'};
+  document.getElementById('measured').innerHTML = C.filter(c => c.evidence === 'measured')
+    .sort((a, b) => tests(b).filter(t => t[1]).length - tests(a).filter(t => t[1]).length || a.company.localeCompare(b.company))
+    .map(c => `<div class="claim"><div class="co">${esc(short(c.company))}<a class="pg" href="${esc(pdf(c))}" rel="noopener">p. ${c.page}</a></div>
+      <div><span class="fig">${esc(c.figure)}</span> ${esc(c.claim)}
+      <div class="misses">${tests(c).map(([n, ok]) => `<span class="miss${ok ? ' ok' : ''}">${ok ? '' : 'no '}${esc(n)}</span>`).join('')}
+      <span class="miss">${esc(scopeName[c.scope] || c.scope)}</span></div></div></div>`).join('');
+
+  // Paths
+  const pc = p => C.filter(c => c.path === p).length;
+  document.getElementById('path-text').textContent =
+    `Of the ${C.length} claims, ${pc('save')} describe doing the same work with less cost or effort. ${pc('scale')} describe more output or sales per unit of work, and ${pc('innovate')} a new AI product's own sales.`;
+  document.getElementById('split').innerHTML = [['save','Save: same work, less effort'],['scale','Scale: more output per person'],['innovate','Innovate: new AI business']]
+    .map(([p, l]) => `<div><b>${pc(p)}</b>${esc(l)}</div>`).join('');
+
+  // Explorer
+  const fi = id => document.getElementById(id);
+  const sectors = [...new Set(CO.map(c => c.sector))].sort();
+  fi('f-sector').insertAdjacentHTML('beforeend', sectors.map(s => `<option value="${s}">${esc(SECT[s] || s)}</option>`).join(''));
+  fi('f-company').insertAdjacentHTML('beforeend', CO.map(c => c.company).sort().map(n => `<option>${esc(n)}</option>`).join(''));
+  let shown = [];
+  const render = () => {
+    const ix = fi('f-index').value, se = fi('f-sector').value, ev = fi('f-evidence').value, co = fi('f-company').value;
+    let peerSector = '';
+    if (co) peerSector = (CO.find(c => c.company === co) || {}).sector;
+    shown = C.filter(c => (!ix || c.index === ix) && (!se || c.sector === se) && (!ev || c.evidence === ev) && (!peerSector || c.sector === peerSector));
+    const rank = {measured: 0, target: 1, qualitative: 2};
+    shown.sort((a, b) => (co ? (b.company === co) - (a.company === co) : 0) || rank[a.evidence] - rank[b.evidence] || a.company.localeCompare(b.company) || a.page - b.page);
+    fi('rows').innerHTML = shown.length ? shown.map(c => `<tr${c.company === co ? ' style="background:var(--soft)"' : ''}>
+      <td class="co">${esc(short(c.company))} <span class="small">${esc(c.index)}</span></td>
+      <td class="pg"><a href="${esc(pdf(c))}" rel="noopener">p. ${c.page}</a></td>
+      <td>${esc(c.claim)}</td><td>${esc(c.figure)}</td>
+      <td><span class="level ${c.evidence}"><i aria-hidden="true"></i>${levelName[c.evidence]}</span></td></tr>`).join('')
+      : `<tr><td colspan="5" class="empty">No claims match these filters. ${co ? 'This sector has no AI claims in its reports.' : 'Clear a filter to see more.'}</td></tr>`;
+    const peers = peerSector ? CO.filter(c => c.sector === peerSector) : null;
+    fi('count').textContent = peers
+      ? `${shown.length} claims from ${new Set(shown.map(c => c.company)).size} of the ${peers.length} ${SECT[peerSector] || peerSector} companies. ${short(co)} has ${shown.filter(c => c.company === co).length}.`
+      : `${shown.length} of ${C.length} claims`;
+  };
+  ['f-index', 'f-sector', 'f-evidence', 'f-company'].forEach(id => fi(id).addEventListener('change', render));
+  fi('dl').addEventListener('click', () => {
+    const cols = ['company', 'index', 'sector', 'page', 'claim', 'figure', 'evidence', 'metric_type', 'scope', 'period', 'baseline', 'path', 'function', 'ai_bundled', 'checkable', 'pdf_url'];
+    const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const csv = [cols.join(','), ...shown.map(c => cols.map(k => q(c[k])).join(','))].join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'}));
+    a.download = 'ai-claims-dax-atx.csv'; a.click(); URL.revokeObjectURL(a.href);
+  });
+  render();
+  const withClaims = new Set(C.map(c => c.company));
+  fi('none').textContent = CO.filter(c => !withClaims.has(c.company)).map(c => short(c.company)).sort().join(', ');
+})();
+</script>
+</body>
+</html>
