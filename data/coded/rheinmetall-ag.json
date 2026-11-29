@@ -1,0 +1,16 @@
+{
+ "sector": "industrials",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "AI mentioned in R&D focus (AI-supported sensors, swarms), market risk and opportunity sections. Product development descriptions only; no outcomes or revenue from AI."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 41,
+   "why": "Says AI technologies are increasingly used in IT to boost process efficiency; no outcome or number."
+  }
+ ]
+}

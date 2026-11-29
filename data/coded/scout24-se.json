@@ -1,0 +1,53 @@
+{
+ "sector": "tech_telecom",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "AI is central to strategy (HeyImmo assistant, PropstackAI, Property Hub). Report says no measurable AI targets and AI impact effectiveness is not systematically tracked (p103). Share price pressured by AI disruption fears (p19). AI tool costs rose (p37), excluded as spending. 'Workforce AI Upskilling Index' in 2026 remuneration. p103: effectiveness of policies on the material topic 'strategic orientation on AI' is not systematically tracked."
+ },
+ "claims": [
+  {
+   "page": 43,
+   "also_pages": [],
+   "claim": "Ordinary operating EBITDA rose 16.5% to EUR 405.7 million; the report credits product mix and efficiency gains and says AI use supported the effect, without a share.",
+   "figure": "EUR 405.7 million",
+   "evidence": "measured",
+   "metric_type": "financial",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "yes",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": true
+  },
+  {
+   "page": 6,
+   "also_pages": [],
+   "claim": "CEO letter says AI significantly raises the productivity of Scout24's internal teams; no figure given.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 43,
+   "why": "AI is named only as one supporting factor behind the EBITDA gain alongside product mix and other efficiency gains; share of AI not stated."
+  },
+  {
+   "page": 30,
+   "why": "PropstackAI said to cut listing creation time significantly; this is a customer-facing product benefit with no Scout24 revenue or usage figure, so excluded."
+  },
+  {
+   "page": 102,
+   "why": "Report calls rising use of HeyImmo and PropstackAI evidence of effectiveness but gives no usage numbers."
+  }
+ ]
+}

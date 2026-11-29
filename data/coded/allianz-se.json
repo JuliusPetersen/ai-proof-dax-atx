@@ -1,0 +1,39 @@
+{
+ "sector": "insurance",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "No measured AI results. AI appears in CEO letter, risk sections, training and remuneration assessment. 15 snippets."
+ },
+ "claims": [
+  {
+   "page": 5,
+   "also_pages": [],
+   "claim": "CEO letter says responsible AI solutions deliver higher customer satisfaction, greater efficiency and better employee experience, without any figure.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 116,
+   "why": "Says AI applications are implemented across product development, underwriting, customer service and claims, but gives no outcome. Not coded."
+  },
+  {
+   "page": 321,
+   "why": "Board remuneration assessment praises GenAI integration through training and deployment, governance only. Not coded."
+  },
+  {
+   "page": 157,
+   "why": "Reviewer: future or planned effect without a figure, not an outcome. Outlook expects profitability support from productivity gains from digitalization and AI adoption in insurance, streamlining processes and improving efficiency; industry statement, no figure."
+  }
+ ]
+}

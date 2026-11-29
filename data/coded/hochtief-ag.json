@@ -1,0 +1,48 @@
+{
+ "sector": "real_estate_construction",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": false,
+  "notes": "AI mostly appears as demand driver for data centers (EUR 16.8 billion new data center orders), which is market exposure, not use of AI. Own AI use is described in a few sustainability-statement paragraphs without figures. AI as demand: EUR 16.8bn data-centre orders from AI infrastructure demand.",
+  "ai_demand": true
+ },
+ "claims": [
+  {
+   "page": 273,
+   "claim": "AI matches material invoices with delivery notes to improve financial control processes.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "use_case",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "finance_hr_admin",
+   "ai_bundled": false
+  },
+  {
+   "page": 269,
+   "claim": "IoT sensors, telematics and AI-aided analytics are said to reduce costs in projects.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 17,
+   "why": "Data center orders of EUR 16.8 billion are a result of AI demand, not of HOCHTIEF's own AI use, so excluded."
+  },
+  {
+   "page": 39,
+   "why": "Says AI tools enhance safety and productivity at group level but only generically."
+  }
+ ]
+}

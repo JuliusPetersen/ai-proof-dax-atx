@@ -1,0 +1,16 @@
+{
+ "sector": "real_estate_construction",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": false,
+  "notes": "Only one AI mention, inside a decarbonisation action plan."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 87,
+   "why": "Expected gas reduction of up to 40% comes from a package of kiln and dryer upgrades including AI-supported operations; target not attributable to AI."
+  }
+ ]
+}

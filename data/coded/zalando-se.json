@@ -1,0 +1,51 @@
+{
+ "sector": "consumer_retail",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "AI in CEO letter, strategy and risk text. Usage: Zalando Assistant used by over 6 million customers; AI discovery feed live in 22 markets by year-end."
+ },
+ "claims": [
+  {
+   "page": 70,
+   "claim": "Pilots of the improved Zalando Assistant with personalisation showed over 40% more high-value interactions such as likes and add-to-cart.",
+   "figure": "over 40%",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "pilot",
+   "period": "2025",
+   "baseline": "yes",
+   "path": "scale",
+   "function": "sales_marketing",
+   "ai_bundled": false
+  },
+  {
+   "page": 65,
+   "claim": "AI automates warehouse operations and speeds up software development, which the company says makes it more efficient.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": false,
+   "also_pages": [
+    10,
+    73
+   ]
+  }
+ ],
+ "doubts": [
+  {
+   "page": 70,
+   "why": "AI discovery feed is said to boost engagement, but no engagement result is given."
+  },
+  {
+   "page": 185,
+   "why": "Machine learning classifies about 18 million articles for packaging compliance; still under development, no result."
+  }
+ ]
+}

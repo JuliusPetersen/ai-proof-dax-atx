@@ -1,0 +1,10 @@
+.cache/
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+.DS_Store
+__pycache__/
+.venv/
+data/pages/
+data/snippets/

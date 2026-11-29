@@ -1,0 +1,41 @@
+{
+ "sector": "tech_telecom",
+ "report_pages": 327,
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "Read in the browser with pdf.js because sap.com returns 403 to scripts. 30 Joule agents released in 2025 (output count, not coded)."
+ },
+ "claims": [
+  {
+   "page": 5,
+   "also_pages": [],
+   "claim": "Operating profit rose 31% in 2025, which the CEO letter credits to a focus on efficiency that includes internal AI adoption; AI's share is not separated.",
+   "figure": "31%",
+   "evidence": "measured",
+   "metric_type": "financial",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "yes",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": true
+  },
+  {
+   "page": 59,
+   "also_pages": [],
+   "claim": "More than two-thirds of SAP's cloud order entry in Q4 2025 included SAP Business AI, over 20 percentage points more than in Q3 2025.",
+   "figure": "more than 20 pp",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "group",
+   "period": "Q4 2025",
+   "baseline": "yes",
+   "path": "innovate",
+   "function": "product_offering",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": []
+}

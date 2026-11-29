@@ -1,0 +1,89 @@
+{
+ "sector": "healthcare_pharma",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "Most specific claims sit on the data, digital and IT strategy page 30. Figures come with few periods and baselines. AI-driven semiconductor demand elsewhere is a market tailwind, not a claim."
+ },
+ "claims": [
+  {
+   "page": 30,
+   "claim": "Internal generative AI platform myGPT Suite costs over 90% less than off-the-shelf alternatives, used by over half the workforce.",
+   "figure": "more than 90% cost savings",
+   "evidence": "measured",
+   "metric_type": "financial",
+   "scope": "group",
+   "period": "",
+   "baseline": "yes",
+   "path": "save",
+   "function": "it_software",
+   "ai_bundled": false
+  },
+  {
+   "page": 30,
+   "claim": "Smartfacturing playbook (modular manufacturing, AI energy optimization, predictive maintenance) cuts time to market by up to 50% at reference sites.",
+   "figure": "up to 50%",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "unit",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": true
+  },
+  {
+   "page": 30,
+   "claim": "Same smartfacturing playbook uses about 20% less energy at reference sites.",
+   "figure": "around 20% less energy",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "unit",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": true
+  },
+  {
+   "page": 30,
+   "claim": "Materials Intelligence platform (AI plus materials science) shortens materials development by about half.",
+   "figure": "about half",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "unit",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "rnd_engineering",
+   "ai_bundled": false,
+   "also_pages": [
+    50
+   ]
+  },
+  {
+   "page": 30,
+   "claim": "For one dielectric, the AI-based lab-to-fab approach cut the number of candidate atomic-layer sequences from an astronomically large number to about 50.",
+   "figure": "about 50",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "use_case",
+   "period": "",
+   "baseline": "yes",
+   "path": "save",
+   "function": "rnd_engineering",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 30,
+   "why": "Periods and baselines of the myGPT, smartfacturing and Materials Intelligence figures are not stated; the 1038 step count may be a typo in the report."
+  },
+  {
+   "page": 41,
+   "why": "AIDDISON drug discovery platform is described as accelerating discovery but without a result."
+  }
+ ]
+}

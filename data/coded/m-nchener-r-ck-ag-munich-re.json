@@ -1,0 +1,20 @@
+{
+ "sector": "insurance",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": false,
+  "notes": "AI appears as strategy intent in Ambition 2030 (cost efficiency, ERGO 'Leadership in AI'), board skills matrix, compliance. No outcome or number tied to AI."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 9,
+   "why": "States plan to boost cost efficiency by deploying AI systematically; ambition only, no number."
+  },
+  {
+   "page": 149,
+   "why": "ERGO says AI and other technologies make it faster and more efficient; framed as a foundation, no result."
+  }
+ ]
+}

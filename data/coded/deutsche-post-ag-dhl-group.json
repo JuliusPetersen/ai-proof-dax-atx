@@ -1,0 +1,6 @@
+{"sector":"transport_logistics",
+"company_sheet":{"usage_stats":false,"ai_strategy_section":false,"ai_risk_mentioned":true,"notes":"AI mostly in supervisory board governance and cyber risk. Only one operational claim, in the board letter. No figures linked to AI."},
+"claims":[
+{"page":5,"also_pages":[],"claim":"Robotics and AI increasingly improve quality and efficiency in customer service, customs clearance, fulfillment and service logistics, as part of the Fit for Growth cost programme; no figures.","figure":"","evidence":"qualitative","metric_type":"operational","scope":"group","period":"2025","baseline":"no","path":"save","function":"operations_manufacturing","ai_bundled":true}
+],
+"doubts":[{"page":13,"why":"Employees presented AI example applications to the supervisory board. No outcome reported. Not coded."}]}

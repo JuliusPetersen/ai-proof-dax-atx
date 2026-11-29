@@ -1,0 +1,45 @@
+{
+ "sector": "banks_financial_services",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "AI is a stated pillar of the 2028 strategy (p25, p92). Usage counts only: gen-AI tools rolled out to about half of staff, coding assistants for all developers, 16,600 staff trained, Paula chatbot launched. One quantified target, no measured outcome."
+ },
+ "claims": [
+  {
+   "page": 674,
+   "also_pages": [
+    27
+   ],
+   "claim": "Target of annual operating efficiencies by 2028, generated mainly through automation and AI integration, to bring the cost/income ratio below 60%.",
+   "figure": "€ 2 billion",
+   "evidence": "target",
+   "metric_type": "financial",
+   "scope": "group",
+   "period": "2028",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": true
+  }
+ ],
+ "doubts": [
+  {
+   "page": 27,
+   "why": "EUR 1.5bn of investments (including AI) to be offset by at least EUR 2bn efficiencies, but efficiency drivers named there are process optimisation and IT architecture, so AI link is weaker than on p674."
+  },
+  {
+   "page": 92,
+   "why": "Says AI is deployed at scale and could exceed financial plans, lists chatbot Paula, AI agents live, gen-AI tools for half of staff. Only usage, no outcome. Not coded."
+  },
+  {
+   "page": 87,
+   "why": "AI integrated into third-party risk assessment 'to improve efficiency and risk insight', no result. Not coded."
+  },
+  {
+   "page": 91,
+   "why": "Reviewer: future or planned effect without a figure, not an outcome. Bank has modelled cost savings from AI and technology solutions and sees scope to exceed the planned benefits; no figure given here."
+  }
+ ]
+}

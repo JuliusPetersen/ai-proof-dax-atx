@@ -1,0 +1,75 @@
+{
+ "sector": "energy_utilities",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "AI Center of Enablement set up in 2025. Report states AI is a proven component of value creation but quantifies little."
+ },
+ "claims": [
+  {
+   "page": 141,
+   "claim": "AI-assisted anomaly detection on Danube generator sets found four deviations since February 2025; page 142 adds a turbine rod fracture at Freudenau was detected, avoiding major follow-on damage.",
+   "figure": "Four deviations",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "use_case",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": false,
+   "also_pages": [
+    142
+   ]
+  },
+  {
+   "page": 149,
+   "claim": "Generative AI is said to increase efficiency and speed in knowledge work and development.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": false,
+   "also_pages": [
+    148
+   ]
+  },
+  {
+   "page": 123,
+   "claim": "Initial AI technologies in the procurement process are said to raise efficiency.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "unit",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "supply_chain",
+   "ai_bundled": false
+  },
+  {
+   "page": 148,
+   "claim": "AI forecasting, asset-utilisation and pricing models contribute to higher efficiency.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 142,
+   "why": "Wind and PV lakehouse efficiency gains are not attributed to AI, so left out."
+  }
+ ]
+}

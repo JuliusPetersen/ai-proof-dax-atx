@@ -1,0 +1,16 @@
+{
+ "sector": "energy_utilities",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": false,
+  "notes": "German report. Supervisory board AI training, drone imagery for AI damage detection, AI H&S apps; no outcomes reported."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 39,
+   "why": "Around 245 drones feed AI damage detection; a count of drones, not an AI outcome."
+  }
+ ]
+}

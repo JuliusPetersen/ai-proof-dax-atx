@@ -1,0 +1,32 @@
+{
+ "sector": "energy_utilities",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": false,
+  "notes": "AI mostly appears as electricity demand driver (data centres, PPAs with tech firms, data centre site sale p6). Own AI use is one tool, DocumentDialogue, used by over 40% of employees (p30). AI as demand: data centre site sale credited to AI demand (p6).",
+  "ai_demand": true
+ },
+ "claims": [
+  {
+   "page": 30,
+   "also_pages": [],
+   "claim": "The in-house AI tool DocumentDialogue, rolled out Group-wide in 2025, helps staff capture and share information and makes daily administrative work easier and more efficient.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "operational",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "finance_hr_admin",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 6,
+   "why": "Sale of a data centre development project at a former UK power plant site is described as AI opening new opportunities; this is a real estate and demand effect, not AI used by RWE, so not coded."
+  }
+ ]
+}

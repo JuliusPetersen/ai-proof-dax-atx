@@ -1,0 +1,16 @@
+{
+ "sector": "transport_logistics",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": false,
+  "notes": "AI Centre of Competence mentioned (p58). Only deployments and pilots, no outcomes."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 59,
+   "why": "AI-controlled picking robots put into operation and LLM data-quality investigation; no outcome stated."
+  }
+ ]
+}

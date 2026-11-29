@@ -1,0 +1,60 @@
+{
+ "sector": "automotive",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "Strategy imperative 'Spearhead AI Transformation' and Top 10 area 'data and AI'. Mostly goals; page 154 says AI only counts where it delivers measurable benefit but gives no savings figure."
+ },
+ "claims": [
+  {
+   "page": 155,
+   "claim": "Scorpion data and AI tool for after-sales, in use in over 23 markets, reportedly raised sales revenue and profits significantly, no amounts given.",
+   "figure": "23 markets",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "unit",
+   "period": "",
+   "baseline": "no",
+   "path": "scale",
+   "function": "sales_marketing",
+   "ai_bundled": false
+  },
+  {
+   "page": 155,
+   "claim": "AI-based Lastenheftassistent for technical specifications reduces preparation time and errors, giving higher quality needing fewer changes.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "use_case",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "rnd_engineering",
+   "ai_bundled": false
+  },
+  {
+   "page": 147,
+   "claim": "First cross-brand generative AI applications improve efficiency of knowledge management in planning and maintenance.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "use_case",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 146,
+   "why": "More than 110 new production and logistics applications are reported, only some use AI, no outcome."
+  },
+  {
+   "page": 140,
+   "why": "AI improvements to automated driving software stack, no outcome reported."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sector": "chemicals_materials",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "AI appears as macro risk (AI sector correction, p46) and in supplier monitoring. No quantified outcomes."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 37,
+   "why": "Says AI systems are successfully deployed in production and AI lab workflows introduced to accelerate work; no outcome or number, so not coded."
+  }
+ ]
+}

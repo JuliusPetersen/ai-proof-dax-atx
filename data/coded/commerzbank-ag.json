@@ -1,0 +1,46 @@
+{
+ "sector": "banks_financial_services",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "Short snippets. AI appears mostly in supervisory board governance, outlook and planned investments. No quantified AI result. Report cites 90% digital interactions but does not link it to AI."
+ },
+ "claims": [
+  {
+   "page": 5,
+   "also_pages": [
+    218,
+    232
+   ],
+   "claim": "Virtual assistant Ava, one of many AI applications, helps the bank become more efficient and improve customer service; no figures given.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "use_case",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "customer_service",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 201,
+   "why": "Headline says investments in digitalisation and AI boost efficiency, but text gives no outcome. Not coded."
+  },
+  {
+   "page": 230,
+   "why": "Reviewer: future or planned effect without a figure, not an outcome. Planned 2026 AI investment in lending should significantly raise processing speed for lending customers and widen pre-approved loans; AI in risk management should cut employee workload."
+  },
+  {
+   "page": 232,
+   "why": "Reviewer: future or planned effect without a figure, not an outcome. Bank aims to raise productivity through AI and shoring, leading to headcount cuts in central staff functions and German operations, with group headcount roughly constant to 2028."
+  },
+  {
+   "page": 5,
+   "why": "Reviewer: future or planned effect without a figure, not an outcome. CEO says faster-than-expected AI effects could give a tailwind not yet included in the 2028 targets (15% return on equity, 50% cost/income ratio)."
+  }
+ ]
+}

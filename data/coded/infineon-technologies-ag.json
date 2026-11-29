@@ -1,0 +1,36 @@
+{
+ "sector": "tech_telecom",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "Semiconductor maker. Most AI mentions are about demand for its chips from AI data centers (own product revenue), not about using AI internally. AI risk limited to AI-generated misinformation and market-demand dependence. Internal AI use (chip design, customer support) has no figures. Reviewer: AI-server power supply revenue (p50: about EUR 250m to over EUR 700m, FY2025; p8: FY2026 forecast around EUR 1.5bn) is demand from AI data centres, not AI use, so moved out of the claims.",
+  "ai_demand": true
+ },
+ "claims": [
+  {
+   "page": 34,
+   "also_pages": [],
+   "claim": "Generative language models in the developer community give customers faster and easier access to Infineon resources; AI share of support will be expanded.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "unit",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "customer_service",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 50,
+   "why": "Revenue is from selling chips into AI data centers (AI demand), not from AI use; coded as innovate on own product revenue. Human may prefer to exclude."
+  },
+  {
+   "page": 37,
+   "why": "AI said to support chip design, verification and customer support; no outcome."
+  }
+ ]
+}

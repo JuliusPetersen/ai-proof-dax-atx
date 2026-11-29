@@ -1,0 +1,77 @@
+{
+ "sector": "banks_financial_services",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": false,
+  "notes": "Group AI Strategy and Governance Policy mentioned; results appear only in local CEO interviews (BCR Romania, Slovenska sporitelna, Erste Hungary). BCR: 25% of colleagues use AI assistants daily. Group level has no AI outcome numbers."
+ },
+ "claims": [
+  {
+   "page": 50,
+   "also_pages": [],
+   "claim": "At Romanian subsidiary BCR, AI-driven solutions in corporate lending cut processing time for loan drawdowns by 80%.",
+   "figure": "80%",
+   "evidence": "measured",
+   "metric_type": "operational",
+   "scope": "use_case",
+   "period": "2025",
+   "baseline": "yes",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": false
+  },
+  {
+   "page": 47,
+   "also_pages": [],
+   "claim": "Slovenska sporitelna expanded AI-driven automation in document handling and coding support, which reduced manual workload and improved speed.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "unit",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": false
+  },
+  {
+   "page": 46,
+   "also_pages": [],
+   "claim": "A real-time AI assistant in the Slovak call centre improved accuracy and consistency of support during live conversations.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "unit",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "customer_service",
+   "ai_bundled": false
+  },
+  {
+   "page": 54,
+   "also_pages": [],
+   "claim": "Erste Bank Hungary launched an in-house AI chatbot that helps branch and contact centre staff answer client questions faster and more accurately.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "unit",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "customer_service",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 50,
+   "why": "BCR says mortgage insurance policy workflows were simplified and processing time halved in the same passage as AI-driven solutions; AI is not clearly named as cause, so not coded."
+  },
+  {
+   "page": 24,
+   "why": "AI said to be core to providing financial advice to everyone; strategy statement without outcome."
+  }
+ ]
+}

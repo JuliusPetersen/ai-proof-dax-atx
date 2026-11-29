@@ -1,0 +1,21 @@
+{
+ "sector": "tech_telecom",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "AI appears almost only as market driver (AI servers, AI infrastructure demand for IC substrates). Not AI use by the company. Page 74/226 EBIT effect comes from customer demand for AI compute, not from AT&S using AI. AI as demand: EBIT effect from AI compute demand (p226).",
+  "ai_demand": true
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 226,
+   "why": "Expects high double-digit million EUR EBIT effect from Chongqing expansion driven by AI compute demand; this is customer demand for substrates, not an AI product or AI use by AT&S, so not coded."
+  },
+  {
+   "page": 211,
+   "why": "Says production processes will increasingly be supported by AI in future to cut material, energy and water use; forward-looking, no outcome reported."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"sector":"healthcare_pharma","company_sheet":{"usage_stats":true,"ai_strategy_section":true,"ai_risk_mentioned":true,"notes":"More than 30 AI and analytics tools in operation (usage count only). AI strategy is a short passage in the digitalisation outlook. Most AI content is ambition, R&D and governance. One qualitative HR claim."},
+"claims":[
+{"page":116,"also_pages":[],"claim":"AI algorithms introduced in 2025 match, score and rank candidates against open roles in the HR system, said to speed up hiring.","figure":"","evidence":"qualitative","metric_type":"none","scope":"group","period":"2025","baseline":"no","path":"save","function":"finance_hr_admin","ai_bundled":false}
+],
+"doubts":[{"page":98,"why":"More than 30 AI and analytics tools plus new US chatbots (AskHUGO, Nutrition Support Tool) listed with no outcomes. Not coded."},{"page":187,"why":"Interwell Health uses machine learning to personalise care, but no result is given."}]}

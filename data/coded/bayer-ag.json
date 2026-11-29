@@ -1,0 +1,34 @@
+{
+ "sector": "healthcare_pharma",
+ "report_pages": 430,
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "Read in the browser with pdf.js because bayer.com returns 403 to scripts. AI adoption appears as an IT priority in board remuneration targets (p397)."
+ },
+ "claims": [
+  {
+   "page": 9,
+   "also_pages": [
+    32
+   ],
+   "claim": "The in-house generative AI tool MyGenAssist is said to help employees streamline workflows and work more efficiently; no figure.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "cross_functional",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 91,
+   "why": "AI saves time in pharma R&D is framed as an opportunity, not a result"
+  }
+ ]
+}

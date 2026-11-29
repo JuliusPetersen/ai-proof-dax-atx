@@ -1,0 +1,53 @@
+{
+ "sector": "consumer_retail",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "Section 'Digitalization and Artificial Intelligence' inside R&D chapter. Usage counts (3,800 employees in AI training, 22,000 SKINLY participants) are mostly tesa subsidiary or research data, not outcomes. No quantified AI result."
+ },
+ "claims": [
+  {
+   "page": 38,
+   "also_pages": [],
+   "claim": "Internally built AI tool wrinkle.ai analyses eye-corner wrinkles in 3D and significantly cuts image analysis time, making efficacy studies more efficient.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "operational",
+   "scope": "use_case",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "rnd_engineering",
+   "ai_bundled": false
+  },
+  {
+   "page": 37,
+   "also_pages": [],
+   "claim": "At the Mumbai lab, generative AI lab assistant B.Essence and the Uncountable platform let the team develop formulations faster and process data more efficiently.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "operational",
+   "scope": "unit",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "rnd_engineering",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 26,
+   "why": "Management report says AI automates routine tasks and speeds decisions, generic with no outcome. Not coded."
+  },
+  {
+   "page": 39,
+   "why": "SKINLY has 22,000 participants and 140 million images; this is research scale and usage, not an outcome. Not coded."
+  },
+  {
+   "page": 35,
+   "why": "Reviewer: future or planned effect without a figure, not an outcome. New Hamburg innovation center is meant to use AI and digital workflows to shorten development cycles and improve predictability of results; opens 2028, no target figure."
+  }
+ ]
+}

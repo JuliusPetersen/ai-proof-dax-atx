@@ -1,0 +1,16 @@
+{
+ "sector": "industrials",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "AI appears as macro driver, IT risk guidelines and the KIRAMET scrap-recycling research project. No outcome."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 236,
+   "why": "KIRAMET AI project for scrap sorting runs to end of 2026 with no result yet."
+  }
+ ]
+}

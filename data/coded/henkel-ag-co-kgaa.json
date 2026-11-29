@@ -1,0 +1,20 @@
+{
+ "sector": "chemicals_materials",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": false,
+  "ai_risk_mentioned": true,
+  "notes": "AI described as opportunity and in use cases (generative AI commercial, lab simulation, forecasting, MySparks) without any result or figure."
+ },
+ "claims": [],
+ "doubts": [
+  {
+   "page": 78,
+   "why": "AI use in labs and for demand forecasting is stated with aims such as substantially shorter development time, but no result is reported."
+  },
+  {
+   "page": 11,
+   "why": "Battery customers' savings from AI simulation is a customer promise without Henkel revenue."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "sector": "chemicals_materials",
+ "company_sheet": {
+  "usage_stats": true,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": false,
+  "notes": "AI strategy discussed in CEO interview and digitalization section; Data & AI Hub in Barcelona (about 25 to 30 graduates) is usage and investment only."
+ },
+ "claims": [
+  {
+   "page": 19,
+   "claim": "Proprietary Symvision AI platform lets Symrise develop formulations faster and more precisely, shortening development cycles.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "",
+   "baseline": "no",
+   "path": "save",
+   "function": "rnd_engineering",
+   "ai_bundled": false,
+   "also_pages": [
+    49
+   ]
+  }
+ ],
+ "doubts": [
+  {
+   "page": 18,
+   "why": "CEO says AI will be applied more in briefings, procurement and development; it is intent, not result."
+  }
+ ]
+}

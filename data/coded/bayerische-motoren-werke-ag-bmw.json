@@ -1,0 +1,33 @@
+{
+ "sector": "automotive",
+ "company_sheet": {
+  "usage_stats": false,
+  "ai_strategy_section": true,
+  "ai_risk_mentioned": true,
+  "notes": "Coded by the author (added after the URL fix). AI in plants and GenAI described as in use, no outcomes with figures."
+ },
+ "claims": [
+  {
+   "page": 64,
+   "also_pages": [
+    16
+   ],
+   "claim": "Camera-based AI quality checks in production are described as extremely efficient and used to safeguard in-house component production; no figure.",
+   "figure": "",
+   "evidence": "qualitative",
+   "metric_type": "none",
+   "scope": "group",
+   "period": "2025",
+   "baseline": "no",
+   "path": "save",
+   "function": "operations_manufacturing",
+   "ai_bundled": false
+  }
+ ],
+ "doubts": [
+  {
+   "page": 29,
+   "why": "AI makes processes more efficient and improves customer care: stated generally, coded once via p64"
+  }
+ ]
+}
