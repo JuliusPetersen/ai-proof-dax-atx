@@ -57,6 +57,14 @@ def test_section_numbers_match_page():
     assert not companies(lambda c: c["company"] == "Deutsche Telekom AG" and c["evidence"] != "qualitative")
 
 
+def test_failure_counts_match_page():
+    m = [c for c in CLAIMS if c["evidence"] == "measured"]
+    assert sum(c["scope"] not in ("group", "unit") for c in m) == 8
+    assert sum(c["baseline"] != "yes" for c in m) == 8
+    assert "8 of the 15 measured claims have none" in PAGE and "8 of the 15 measured claims fail here" in PAGE
+    assert all(not c["figure"] for c in CLAIMS if c["evidence"] == "qualitative")
+
+
 def test_every_claim_has_valid_page_link():
     for c in CLAIMS:
         assert c["pdf_url"].startswith("https://"), c["company"]

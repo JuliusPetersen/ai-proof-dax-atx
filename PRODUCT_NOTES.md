@@ -21,8 +21,8 @@ result is not comparable across companies.
 
 ## What they can do after using it once
 Filter peers by sector, index and evidence level, open the exact page of every claim, and download a
-peer pack as CSV. Use the checkable-claim test (measured, figure, period, baseline, group or unit
-scope) to set the bar for the client's own business case.
+peer pack as CSV. Use the checkable-claim test (measured, figure and period, baseline, group or unit
+scope, AI not bundled with other drivers) to set the bar for the client's own business case.
 
 ## Why the companies or BCG don't already offer this
 Companies report on themselves only. BCG's published outside-in work covers 600+ US companies through

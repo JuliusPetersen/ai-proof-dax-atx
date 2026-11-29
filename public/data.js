@@ -1166,7 +1166,7 @@ window.DATA = {
 "page": 155,
 "also_pages": "",
 "claim": "Scorpion data and AI tool for after-sales, in use in over 23 markets, reportedly raised sales revenue and profits significantly, no amounts given.",
-"figure": "23 markets",
+"figure": "",
 "evidence": "qualitative",
 "metric_type": "none",
 "scope": "unit",
