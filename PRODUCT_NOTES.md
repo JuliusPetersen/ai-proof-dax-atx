@@ -16,7 +16,7 @@ finance teams that write the AI section of next year's annual report.
 
 ## What they do today and what it costs
 They pull quotes from press coverage and survey decks, or ask analysts to read reports. A DAX annual
-report has 250 to 750 pages; finding the AI passages by hand takes about an hour per report, and the
+report has 76 to 756 pages; finding and judging the AI passages by hand takes hours per company, and the
 result is not comparable across companies.
 
 ## What they can do after using it once

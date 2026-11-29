@@ -9,19 +9,6 @@
  "claims": [
   {
    "page": 30,
-   "claim": "Internal generative AI platform myGPT Suite costs over 90% less than off-the-shelf alternatives, used by over half the workforce.",
-   "figure": "more than 90% cost savings",
-   "evidence": "measured",
-   "metric_type": "financial",
-   "scope": "group",
-   "period": "",
-   "baseline": "yes",
-   "path": "save",
-   "function": "it_software",
-   "ai_bundled": false
-  },
-  {
-   "page": 30,
    "claim": "Smartfacturing playbook (modular manufacturing, AI energy optimization, predictive maintenance) cuts time to market by up to 50% at reference sites.",
    "figure": "up to 50%",
    "evidence": "measured",
@@ -84,6 +71,10 @@
   {
    "page": 41,
    "why": "AIDDISON drug discovery platform is described as accelerating discovery but without a result."
+  },
+  {
+   "page": 30,
+   "why": "Reviewer round 1: myGPT costing over 90% less than off-the-shelf tools is the cost of AI itself (AI spending), which the codebook excludes. Internal generative AI platform myGPT Suite costs over 90% less than off-the-shelf alternatives, used by over half the workforce."
   }
  ]
 }

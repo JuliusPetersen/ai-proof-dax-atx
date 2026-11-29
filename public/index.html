@@ -118,8 +118,8 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
 <header class="prose">
   <h1>What Germany's and Austria's largest companies can prove about AI</h1>
   <p class="lede">I went through the AI passages in the 2025 annual reports of all 60 DAX and ATX companies, with AI coding agents and a check of every measured claim by hand.
-  59 write about AI. 8 report a measured result. <strong>One</strong> reports a company-level result with a
-  baseline that is not mixed up with other drivers.</p>
+  59 write about AI. 8 report a measured result. <strong>None</strong> shows a gain from its own use of AI
+  that passes five basic tests. The one claim that passes them is SAP selling AI, not using it.</p>
   <p>Each claim below links to the report page it comes from. The register is meant for anyone preparing
   an AI business case for a German or Austrian board: it shows what peers have actually put on the
   record, and the bar a claim has to clear before a CFO should believe it.</p>
@@ -130,19 +130,20 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
   <h2 id="ladder-h" class="prose">From talk to proof, step by step</h2>
   <div class="ladder" id="ladder" role="list"></div>
   <p class="note-under">Company names appear once ten or fewer remain. A checkable claim is measured, has a figure, a period,
-  a baseline, covers the group or a business unit, and is not bundled with other drivers.</p>
+  a baseline, covers the group or a business unit, and is not bundled with other drivers. SAP's checkable claim is the share
+  of cloud orders that included its AI product, a sales figure.</p>
 </section>
 
 <section class="prose" aria-labelledby="closest-h">
   <h2 id="closest-h">The measured results, and what each one lacks</h2>
-  <p>Sixteen claims from eight companies carry a number for something that already happened. Most are one
+  <p>Fifteen claims from eight companies carry a number for something that already happened. Most are one
   use case, have no period, or credit AI together with automation or a product mix. That does not make
   them wrong. It makes them hard to use as a peer benchmark.</p>
 </section>
 <div id="measured"></div>
 
 <section aria-labelledby="pattern-h">
-  <h2 id="pattern-h" class="prose">Almost every claim is about saving effort</h2>
+  <h2 id="pattern-h" class="prose">Almost every AI number is about saving effort</h2>
   <div class="prose">
   <p id="path-text"></p>
   <div class="split" id="split"></div>
@@ -156,9 +157,9 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
 <section class="prose" aria-labelledby="survey-h">
   <h2 id="survey-h">What companies tell surveys and what they put in the report</h2>
   <p>BCG's Applied AI Index (30 September 2026, 1,330 executives) finds that nearly half of companies now capture meaningful
-  value from AI. A year earlier BCG had found 5% generating substantial value. In the audited reports of these 60 companies, 8 report any measured AI result and one
-  reports a result that passes all five tests. The two numbers do not contradict each other. Survey answers are
-  self-reported and anonymous, while an annual report is signed and reviewed. The gap between them is the work a
+  value from AI. A year earlier BCG had found 5% generating substantial value. In the published annual reports of these 60 companies, 8 report any measured AI result and none reports a gain
+  from using AI that passes all five tests. The two numbers do not contradict each other. Survey answers are
+  self-reported and anonymous, while an annual report is published under the company's name. The gap between them is the work a
   board still has to do: turning value it believes in into value it can show.</p>
 </section>
 
@@ -168,16 +169,16 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
   power supplies for AI servers rose from about EUR 250 million to over EUR 700 million in fiscal 2025 (p. 50).
   AT&amp;S, HOCHTIEF and RWE credit orders or deals to AI data centres. These are left out of the claims, because
   they say nothing about what AI does inside the company.</p>
-  <p>Numbers on internal use do exist, just not in the audited report. Deutsche Telekom's annual report has
+  <p>Numbers on internal use do exist, just not in the annual report. Deutsche Telekom's annual report has
   62 pages that mention AI and no figure for its own AI effects; it says the RAN Guardian agent cuts network
   troubleshooting time (p. 48). At its AI Investor Day on 5 October 2026 the same agent came with a number:
   response time to network strain down from several hours to about one minute. Telekom also expects AI and
   automation to cut indirect costs by about EUR 2.5 billion by 2030 compared with 2023. The FY2026 reports,
-  due in spring 2027, will show whether such figures move into the audited record.</p>
+  due in spring 2027, will show whether such figures move into the annual report.</p>
 </section>
 
 <section aria-labelledby="explore-h">
-  <h2 id="explore-h" class="prose">All 67 claims</h2>
+  <h2 id="explore-h" class="prose">All 66 claims</h2>
   <p class="prose">Filter by index, sector or evidence. Pick a company to see its own claims next to those of its sector peers.
   The page link opens the report at that page in most browsers.</p>
   <div class="filters" role="group" aria-label="Filters">
@@ -200,7 +201,7 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
   <p>The five tests used here work as a checklist for any AI business case, a vendor's promise or a draft of
   next year's annual report. A claim that passes all five can be compared with a peer's.</p>
   <ol class="checklist">
-    <li><strong>Measured, not expected.</strong> It already happened. 49 of 67 claims have no number at all, and 2 are targets.</li>
+    <li><strong>Measured, not expected.</strong> It already happened. 49 of 66 claims have no number at all, and 2 are targets.</li>
     <li><strong>A figure.</strong> Euros, hours, a share of a process, an error rate.</li>
     <li><strong>A period.</strong> Which year or quarter. Merck's five results on page 30 have none.</li>
     <li><strong>A baseline.</strong> Compared with what: last year, the process before AI, a control group.</li>
@@ -213,16 +214,18 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
 <section class="prose" aria-labelledby="method-h">
   <h2 id="method-h">Method and limits</h2>
   <details open><summary>How the register was built</summary>
-    <p>Reports: the FY2025 annual report of every DAX 40 and ATX company as of November 2026 (for September or March year-ends the
-    latest full year), downloaded from investor relations pages. A script keeps the pages that mention AI (1,019 of about 22,000; SAP and Bayer block scripted downloads, so I read those two in the browser)
+    <p>Reports: the FY2025 annual report of every DAX 40 and ATX company as of November 2026 (DAX after HOCHTIEF replaced Porsche SE on 22 June 2026, per STOXX; ATX per Wiener Börse after the
+    21 September 2026 review; for September or March year-ends the latest full year), downloaded from investor relations pages. A script keeps the pages that mention AI (1,019 of about 22,000; SAP and Bayer block scripted downloads, so I read those two in the browser)
     and cuts them to the passages around each mention. Coding followed a written codebook: a claim needs AI as the
     cause, an outcome, and the company itself as the place where it happens. Claude subagents coded the passages, a second
     script checked that every figure appears on the cited page, and I then read every measured and target claim against
-    the page and corrected eleven codings: Infineon's two AI-server revenue figures moved out, Scout24's EBITDA claim
-    marked as bundled, one scope and one figure fixed, and six forward-looking statements without a number removed.</p>
+    the page and corrected twelve codings: Infineon's two AI-server revenue figures moved out, Scout24's EBITDA claim
+    marked as bundled, one scope and one figure fixed, Merck's cost comparison for its own AI tool removed as AI spending,
+    and six forward-looking statements without a number removed. I read every qualitative claim against its passage, not
+    the full page. Agents may have missed claims; a script that lists every AI sentence with a number is the safety net.</p>
   </details>
   <details><summary>What this does not show</summary>
-    <p>It does not show whether companies get value from AI. It shows what they are willing to put in an audited report.
+    <p>It does not show whether companies get value from AI. It shows what they are willing to put in their annual report.
     Capital markets days, earnings calls and press releases are not included. No second person has coded the same
     reports, so agreement between coders is not measured. The path labels (save, scale, innovate) are my reading of
     each claim. Nobody at a company or a consultancy has used this register yet.</p>
@@ -307,9 +310,10 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule);
       <span class="miss">${esc(scopeName[c.scope] || c.scope)}</span></div></div></div>`).join('');
 
   // Paths
-  const pc = p => C.filter(c => c.path === p).length;
+  const NUMD = C.filter(c => c.evidence !== 'qualitative');
+  const pc = p => NUMD.filter(c => c.path === p).length;
   document.getElementById('path-text').textContent =
-    `Of the ${C.length} claims, ${pc('save')} describe doing the same work with less cost or effort. ${pc('scale')} describe more output or sales per unit of work, and ${pc('innovate')} a new AI product's own sales.`;
+    `Of the ${NUMD.length} claims that carry a number, ${pc('save')} describe doing the same work with less cost or effort. ${pc('scale')} describes more output per unit of work, and ${pc('innovate')} a new AI product's own sales. Claims without a number lean the same way, but there fewer errors or better quality also count as saving, so they are left out of this comparison.`;
   document.getElementById('split').innerHTML = [['save','Save: same work, less effort'],['scale','Scale: more output per person'],['innovate','Innovate: new AI business']]
     .map(([p, l]) => `<div><b>${pc(p)}</b>${esc(l)}</div>`).join('');
 

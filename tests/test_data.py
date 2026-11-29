@@ -36,17 +36,19 @@ def test_headline_numbers_match_page():
     assert len(COMPANIES) == 60
     assert sum(int(c["ai_pages"]) > 0 for c in COMPANIES) == 59
     assert len(companies(lambda c: c["evidence"] == "measured")) == 8
-    assert companies(lambda c: c["checkable"] == "True") == {"SAP SE"}
+    checkable = [c for c in CLAIMS if c["checkable"] == "True"]
+    assert [(c["company"], c["path"]) for c in checkable] == [("SAP SE", "innovate")]  # selling AI, not using it
+    assert "None</strong> shows a gain from its own use of AI" in PAGE
     assert "all 60 DAX and ATX companies" in PAGE and "59 write about AI. 8 report a measured result." in PAGE
 
 
 def test_section_numbers_match_page():
     measured = [c for c in CLAIMS if c["evidence"] == "measured"]
-    assert len(measured) == 16 and "Sixteen claims from eight companies" in PAGE
-    assert len(CLAIMS) == 67 and "All 67 claims" in PAGE
+    assert len(measured) == 15 and "Fifteen claims from eight companies" in PAGE
+    assert len(CLAIMS) == 66 and "All 66 claims" in PAGE
     assert sum(c["evidence"] == "qualitative" for c in CLAIMS) == 49
     assert sum(c["evidence"] == "target" for c in CLAIMS) == 2
-    assert "49 of 67 claims have no number at all, and 2 are targets" in PAGE
+    assert "49 of 66 claims have no number at all, and 2 are targets" in PAGE
     pages = sum(int(c["ai_pages"]) for c in COMPANIES)
     total = sum(int(c["report_pages"]) for c in COMPANIES)
     assert pages == 1019 and 21500 < total < 22500 and "1,019 of about 22,000" in PAGE

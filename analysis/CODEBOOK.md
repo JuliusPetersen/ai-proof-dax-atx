@@ -38,12 +38,17 @@ Count these separately in the company sheet (see section 4).
 - **measured**: a result that has already happened, with a number ("in 2025 the AI assistant handled
   4 million customer queries, 25% of all contacts").
 - **target**: a number for the future ("we expect EUR 1 billion savings by 2028 from AI").
-- **qualitative**: an outcome that has already happened is claimed for the company, without a number. Plans and expectations without a number are not claims ("AI shortened our design
-  cycles"). Record these too, but only one row per distinct outcome.
+- **qualitative**: an outcome that has already happened is claimed for the company, without a number ("AI shortened our design
+  cycles"). Plans and expectations without a number are not claims.
+  
 
 A usage count alone ("10,000 employees use our copilot") is not an outcome. Record it only in the
 company sheet. A usage share of a business process ("AI handles 30% of all incoming invoices") is an
 operational outcome: `measured`, `operational`.
+
+### Path for quality, safety and risk outcomes
+Fewer errors, earlier fault detection or better quality for the same effort count as `save`. This makes `save` the
+default for many statements without a number, so headline comparisons of paths use only claims with a figure.
 
 ## 3. Checkable claim (derived, not coded)
 A claim is **checkable** when it is `measured`, has a `figure`, a `period`, a `baseline`, and a scope of
@@ -66,3 +71,11 @@ reach it.
   specific page and list the others in `also_pages`.
 - If unsure whether AI is the cause, leave it out and mention it in `doubts`.
 - Never infer a number that is not printed.
+
+## 6. Changes to this codebook
+- After the first run the checkable rule had no test for bundling. SAP's 31% operating profit growth (p. 5), which the
+  CEO letter credits to efficiency "including internal AI adoption", would have counted as a checkable AI result. The
+  test "not bundled with other drivers" was added.
+- Qualitative statements about plans were first allowed; they were removed after review (six claims).
+- AI spending was excluded from the start; one claim that compares the cost of an AI tool (Merck, p. 30) was removed in
+  review for that reason.

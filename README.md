@@ -8,10 +8,12 @@ Live: https://ai-proof-dax-atx.bot-pulse.workers.dev
 ## What it found
 - 59 of 60 reports write about AI, on 1,019 of about 22,000 pages.
 - 34 companies claim some AI outcome for themselves. 10 put a number on it, 8 report a measured result.
-- One claim passes all five tests (measured, figure, period, baseline, group or unit scope, AI not
-  bundled with other drivers): SAP's share of cloud order entry that included Business AI in Q4 2025.
-- 63 of 67 claims are about saving cost or effort. BCG Henderson Institute's US study (July 2026) found
-  that most AI leaders use AI to scale instead. Different methods, so this is a contrast, not a test.
+- No company shows a gain from its own use of AI that passes five basic tests (measured, figure and period,
+  baseline, group or unit scope, AI not bundled with other drivers). The one claim that passes is SAP's share
+  of cloud order entry that included Business AI in Q4 2025, a sales figure for selling AI.
+- 15 of the 17 claims with a number are about saving cost or effort. BCG Henderson Institute's US study
+  (July 2026) found that most AI leaders use AI to scale instead. Different methods, so this is a contrast,
+  not a test.
 - The precise AI numbers in these reports describe AI as a market (Infineon, AT&S, HOCHTIEF, RWE), not
   AI used inside the company.
 
@@ -27,8 +29,10 @@ actually put on the record, and the bar a claim should clear before a CFO believ
    `analysis/CODER_BRIEF.md`; results are in `data/coded/`.
 5. `analysis/validate.py` checks every claim against the codebook and that every number in a figure
    appears on the cited page, then writes `data/claims.csv`, `data/companies.csv` and the page data.
-6. I read every measured and target claim against its page and corrected eleven codings. The reasons
-   are in the `doubts` and `notes` fields of each coded file.
+6. I read every measured and target claim against its page and corrected twelve codings. The reasons
+   are in the `doubts` and `notes` fields of each coded file and in section 6 of the codebook. The biggest
+   correction was to my own rule: the first version would have counted SAP's 31% operating profit growth
+   as a checkable AI result, although the CEO letter credits efficiency in general.
 7. `analysis/numbers_near_ai.py` is a safety net that lists every sentence on an AI page that names AI
    and carries a number, so a coder cannot silently miss one.
 

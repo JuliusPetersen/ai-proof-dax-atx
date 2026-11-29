@@ -652,25 +652,6 @@ window.DATA = {
 "sector": "healthcare_pharma",
 "page": 30,
 "also_pages": "",
-"claim": "Internal generative AI platform myGPT Suite costs over 90% less than off-the-shelf alternatives, used by over half the workforce.",
-"figure": "more than 90% cost savings",
-"evidence": "measured",
-"metric_type": "financial",
-"scope": "group",
-"period": "",
-"baseline": "yes",
-"path": "save",
-"function": "it_software",
-"ai_bundled": false,
-"checkable": false,
-"pdf_url": "https://www.reports.emdgroup.com/en/annualreport/2025/_assets/downloads/entire-emd-ar25.pdf"
-},
-{
-"company": "Merck KGaA",
-"index": "DAX",
-"sector": "healthcare_pharma",
-"page": 30,
-"also_pages": "",
 "claim": "Smartfacturing playbook (modular manufacturing, AI energy optimization, predictive maintenance) cuts time to market by up to 50% at reference sites.",
 "figure": "up to 50%",
 "evidence": "measured",
@@ -1744,7 +1725,7 @@ window.DATA = {
 "ai_pages": 41,
 "report_pages": "565",
 "pdf_url": "https://www.reports.emdgroup.com/en/annualreport/2025/_assets/downloads/entire-emd-ar25.pdf",
-"claims": 5
+"claims": 4
 },
 {
 "usage_stats": false,
